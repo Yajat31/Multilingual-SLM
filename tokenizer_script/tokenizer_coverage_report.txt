@@ -1,0 +1,120 @@
+TOKENIZER COVERAGE ANALYSIS REPORT
+==================================================
+
+Tokenizer: ./multilingual_tokenizer.model
+Analysis Date: 2025-08-28 15:22:40
+
+ENGLISH COVERAGE ANALYSIS
+------------------------------
+Token Coverage Rate: 1.0000 (100.00%)
+Character Coverage Rate: 1.0000 (100.00%)
+Average Compression: 4.47 chars/token
+Average UNK Rate: 0.0000 (0.00%)
+Total Characters: 3,328,809
+Total Tokens: 746,778
+UNK Tokens: 0
+Unique Characters: 568
+Unique Tokens Used: 23,425
+
+Most Common Characters:
+  ' ': 543,921
+  'e': 310,941
+  't': 219,736
+  'a': 209,160
+  'o': 203,903
+  'i': 185,826
+  'n': 182,225
+  'r': 166,657
+  's': 164,608
+  'l': 110,763
+
+Most Common Tokens:
+  '.': 28,953
+  ',': 24,319
+  '▁the': 24,252
+  '▁and': 16,611
+  '▁to': 15,339
+  '▁of': 13,427
+  '▁a': 11,730
+  '▁in': 9,049
+  '▁is': 6,919
+  '▁for': 6,274
+
+==================================================
+
+HINDI COVERAGE ANALYSIS
+------------------------------
+Token Coverage Rate: 1.0000 (100.00%)
+Character Coverage Rate: 1.0000 (100.00%)
+Average Compression: 4.04 chars/token
+Average UNK Rate: 0.0000 (0.00%)
+Total Characters: 4,191,301
+Total Tokens: 1,056,376
+UNK Tokens: 0
+Unique Characters: 275
+Unique Tokens Used: 17,587
+
+Most Common Characters:
+  ' ': 812,863
+  'ा': 273,910
+  'क': 226,062
+  'र': 214,741
+  'े': 202,464
+  '्': 147,855
+  'न': 134,612
+  'स': 132,183
+  'ि': 130,018
+  'ी': 128,402
+
+Most Common Tokens:
+  '▁के': 32,841
+  '।': 30,118
+  '▁में': 24,223
+  '▁है': 23,860
+  ',': 20,258
+  '▁की': 19,056
+  '▁को': 14,636
+  '▁से': 13,934
+  '▁और': 12,930
+  '▁का': 10,941
+
+==================================================
+
+SANTALI COVERAGE ANALYSIS
+------------------------------
+Token Coverage Rate: 1.0000 (100.00%)
+Character Coverage Rate: 1.0000 (100.00%)
+Average Compression: 3.19 chars/token
+Average UNK Rate: 0.0000 (0.00%)
+Total Characters: 214,001
+Total Tokens: 67,583
+UNK Tokens: 0
+Unique Characters: 241
+Unique Tokens Used: 2,248
+
+Most Common Characters:
+  ' ': 36,185
+  'ᱟ': 27,414
+  'ᱮ': 13,382
+  'ᱚ': 11,414
+  'ᱨ': 10,843
+  'ᱤ': 9,093
+  'ᱱ': 8,838
+  'ᱠ': 6,992
+  'ᱜ': 5,703
+  'ᱫ': 5,610
+
+Most Common Tokens:
+  '▁᱾': 2,061
+  '▁ᱨᱮ': 1,410
+  '▁ᱨᱮᱭᱟᱜ': 1,153
+  ',': 1,116
+  '▁ᱫᱚ': 1,001
+  '▁ᱟᱨ': 834
+  '▁ᱠᱚ': 722
+  '▁': 425
+  'ᱟ': 386
+  '▁ᱢᱤᱫᱴᱟᱝ': 380
+
+==================================================
+

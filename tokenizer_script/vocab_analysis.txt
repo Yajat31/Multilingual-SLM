@@ -1,0 +1,32 @@
+Detailed Vocabulary Analysis
+==================================================
+
+Total tokens: 40,000
+
+english: 23,928 (59.82%)
+Examples: ▁t, ▁a, in, he, re
+
+hindi: 12,789 (31.97%)
+Examples: ▁क, ▁स, ▁ह, ▁म, ▁प
+
+santali: 1,692 (4.23%)
+Examples: ᱨᱮ, ᱟᱹ, ▁ᱠ, ▁ᱨᱮ, ᱟᱨ
+
+numbers: 1,033 (2.58%)
+Examples: ▁1, ▁2, ▁20, 00, ▁3
+
+punctuation: 276 (0.69%)
+Examples: ें, ों, ▁(, ▁", ां
+
+byte_tokens: 256 (0.64%)
+Examples: <0x00>, <0x01>, <0x02>, <0x03>, <0x04>
+
+other: 21 (0.05%)
+Examples: ▁ا, ▁ال, ار, ان, ال
+
+control_tokens: 4 (0.01%)
+Examples: <pad>, <unk>, <s>, </s>
+
+special_tokens: 1 (0.00%)
+Examples: <mask>
+

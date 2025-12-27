@@ -1,0 +1,174 @@
+==========================================
+SLURM_JOB_ID = 2493860
+SLURM_NODELIST = gnode085
+SLURM_JOB_GPUS = 0
+==========================================
+Job started at Thu Sep 11 02:52:52 PM IST 2025 on gnode085
+🔍 PyTorch version: 2.7.1+cu118
+🚀 GPU: NVIDIA GeForce RTX 2080 Ti
+💾 VRAM: 11.3 GB
+📊 Token distribution:
+   English: 1,352,000,000 (52.0%)
+   Hindi: 1,170,000,000 (45.0%)
+   Santali: 78,000,000 (3.0%, 4x oversampled)
+   Total: 2,600,000,000 tokens
+🎯 Training on 2,600,000,000 tokens total
+📊 Distribution: EN=52.0%, HI=45.0%, Santali=3.0% (4x)
+⚡ Hybrid approach: Steps for training mechanics, tokens for progress tracking
+🌍 Starting Multilingual Qwen3 training (150M params)
+🔧 Config: 768d, 12L, 12H, GQA=6
+💻 Device: cuda
+🏗️ Model: 136,909,056 parameters
+🔍 Found latest checkpoint: checkpoints/checkpoint_latest.pt
+📂 Loading checkpoint: checkpoints/checkpoint_latest.pt
+✅ Resumed from step 200000, tokens: 1,228,800,000
+🔤 Loading tokenizer from multilingual_tokenizer.model
+📊 Target tokens - English: 1,352,000,000, Hindi: 1,170,000,000, Santali: 78,000,000
+🔄 Santali oversampling: 4x
+🎯 Total target: 2,600,000,000 tokens
+⏭️ Resuming from 1,228,800,000 tokens
+🌍 Multilingual mixing ratios: EN=52.0%, HI=45.0%, SAT=3.0%
+   Loading Santali: ../Santali/santali_corpus_train_20250827_183428.txt
+📚 Santali sentences: 581,002 (will oversample 4x)
+🌍 Multilingual mixing ratios: EN=52.0%, HI=45.0%, SAT=3.0%
+   Loading Santali: ../Santali/santali_corpus_train_20250827_183428.txt
+📚 Santali sentences: 581,002 (will oversample 4x)
+
+Saving checkpoint at step 205000, 1,259,526,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 205000, 1,259,526,144 tokens)
+
+Saving checkpoint at step 210000, 1,290,246,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 210000, 1,290,246,144 tokens)
+
+Saving checkpoint at step 215000, 1,320,966,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 215000, 1,320,966,144 tokens)
+
+Saving checkpoint at step 220000, 1,351,686,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 220000, 1,351,686,144 tokens)
+
+Saving checkpoint at step 225000, 1,382,406,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 225000, 1,382,406,144 tokens)
+
+Saving checkpoint at step 230000, 1,413,126,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 230000, 1,413,126,144 tokens)
+
+Saving checkpoint at step 235000, 1,443,846,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 235000, 1,443,846,144 tokens)
+
+Saving checkpoint at step 240000, 1,474,566,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 240000, 1,474,566,144 tokens)
+
+Saving checkpoint at step 245000, 1,505,286,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 245000, 1,505,286,144 tokens)
+
+Saving checkpoint at step 250000, 1,536,006,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 250000, 1,536,006,144 tokens)
+
+Saving checkpoint at step 255000, 1,566,726,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 255000, 1,566,726,144 tokens)
+
+Saving checkpoint at step 260000, 1,597,446,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 260000, 1,597,446,144 tokens)
+
+Saving checkpoint at step 265000, 1,628,166,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 265000, 1,628,166,144 tokens)
+
+Saving checkpoint at step 270000, 1,658,886,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 270000, 1,658,886,144 tokens)
+
+Saving checkpoint at step 275000, 1,689,606,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 275000, 1,689,606,144 tokens)
+
+Saving checkpoint at step 280000, 1,720,326,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 280000, 1,720,326,144 tokens)
+
+Saving checkpoint at step 285000, 1,751,046,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 285000, 1,751,046,144 tokens)
+
+Saving checkpoint at step 290000, 1,781,766,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 290000, 1,781,766,144 tokens)
+
+Saving checkpoint at step 295000, 1,812,486,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 295000, 1,812,486,144 tokens)
+
+Saving checkpoint at step 300000, 1,843,206,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 300000, 1,843,206,144 tokens)
+
+Saving checkpoint at step 305000, 1,873,926,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 305000, 1,873,926,144 tokens)
+
+Saving checkpoint at step 310000, 1,904,646,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 310000, 1,904,646,144 tokens)
+
+Saving checkpoint at step 315000, 1,935,366,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 315000, 1,935,366,144 tokens)
+
+Saving checkpoint at step 320000, 1,966,086,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 320000, 1,966,086,144 tokens)
+
+Saving checkpoint at step 325000, 1,996,806,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 325000, 1,996,806,144 tokens)
+
+Saving checkpoint at step 330000, 2,027,526,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 330000, 2,027,526,144 tokens)
+
+Saving checkpoint at step 335000, 2,058,246,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 335000, 2,058,246,144 tokens)
+
+Saving checkpoint at step 340000, 2,088,966,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 340000, 2,088,966,144 tokens)
+
+Saving checkpoint at step 345000, 2,119,686,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 345000, 2,119,686,144 tokens)
+
+Saving checkpoint at step 350000, 2,150,406,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 350000, 2,150,406,144 tokens)
+
+Saving checkpoint at step 355000, 2,181,126,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 355000, 2,181,126,144 tokens)
+
+Saving checkpoint at step 360000, 2,211,846,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 360000, 2,211,846,144 tokens)
+
+Saving checkpoint at step 365000, 2,242,566,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 365000, 2,242,566,144 tokens)
+
+Saving checkpoint at step 370000, 2,273,286,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 370000, 2,273,286,144 tokens)
+
+Saving checkpoint at step 375000, 2,304,006,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 375000, 2,304,006,144 tokens)
+
+Saving checkpoint at step 380000, 2,334,726,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 380000, 2,334,726,144 tokens)
+
+Saving checkpoint at step 385000, 2,365,446,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 385000, 2,365,446,144 tokens)
+
+Saving checkpoint at step 390000, 2,396,166,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 390000, 2,396,166,144 tokens)
+
+Saving checkpoint at step 395000, 2,426,886,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 395000, 2,426,886,144 tokens)
+
+Saving checkpoint at step 400000, 2,457,606,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 400000, 2,457,606,144 tokens)
+
+Saving checkpoint at step 405000, 2,488,326,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 405000, 2,488,326,144 tokens)
+
+Saving checkpoint at step 410000, 2,519,046,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 410000, 2,519,046,144 tokens)
+
+Saving checkpoint at step 415000, 2,549,766,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 415000, 2,549,766,144 tokens)
+
+Saving checkpoint at step 420000, 2,580,486,144 tokens processed
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 420000, 2,580,486,144 tokens)
+💾 Checkpoint saved: checkpoints/checkpoint_latest.pt (step 423178, 2,600,005,632 tokens)
+✅ Training completed in 1102.4 minutes
+🔢 Total steps: 423,178
+🔤 Total tokens processed: 2,600,005,632
+🏆 Best loss: 1.3031
+🎉 Multilingual Qwen3 training complete!
+Job finished at Fri Sep 12 09:15:51 AM IST 2025
